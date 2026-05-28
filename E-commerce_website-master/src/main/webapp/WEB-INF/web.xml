@@ -1,0 +1,54 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+
+  <!-- Register -->
+  <servlet>
+    <servlet-name>RegisterServlet</servlet-name>
+    <servlet-class>com.learn.mycart.servlets.RegisterServlet</servlet-class>
+  </servlet>
+
+  <!-- Login -->
+  <servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>com.learn.mycart.servlets.LoginServlet</servlet-class>
+  </servlet>
+
+  <!-- Logout -->
+  <servlet>
+    <servlet-name>LogoutServlet</servlet-name>
+    <servlet-class>com.learn.mycart.servlets.LogoutServlet</servlet-class>
+  </servlet>
+
+  <!-- Product -->
+  <servlet>
+    <servlet-name>ProductOperationServlet</servlet-name>
+    <servlet-class>com.learn.mycart.servlets.ProductOperationServlet</servlet-class>
+  </servlet>
+
+  <!-- MAPPINGS -->
+
+  <servlet-mapping>
+    <servlet-name>RegisterServlet</servlet-name>
+    <url-pattern>/RegisterServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/LoginServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>LogoutServlet</servlet-name>
+    <url-pattern>/LogoutServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>ProductOperationServlet</servlet-name>
+    <url-pattern>/ProductOperationServlet</url-pattern>
+  </servlet-mapping>
+
+</web-app>
